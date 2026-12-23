@@ -1,0 +1,15 @@
+# Original datasets
+data/raw/
+
+# Python environment and cache
+.venv/
+__pycache__/
+*.pyc
+.ruff_cache/
+
+# Editor settings
+.vscode/
+.kilo/
+
+# Windows metadata
+*:Zone.Identifier
