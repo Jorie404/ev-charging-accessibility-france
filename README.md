@@ -130,6 +130,10 @@ The project is publicly available at:
 The reuse is registered on data.gouv.fr and linked to both
 original datasets: IRVE and INSEE population data.
 
+### Reuse publication screenshot
+
+![Reuse publication on data.gouv.fr](screenshots/reuse_page.jpeg)
+
 ## 9. Credits
 
 Data: IRVE and INSEE.
