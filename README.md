@@ -122,8 +122,13 @@ because of their size.
 
 ## 8. Open data reuse
 
-The dashboard and the reuse registration link will be added
-after publication.
+The project is publicly available at:
+
+- [Interactive dashboard](https://jorie404.github.io/ev-charging-accessibility-france/)
+- [Official reuse page on data.gouv.fr](https://www.data.gouv.fr/reuses/accessibilite-et-equipements-des-bornes-de-recharge-electrique-dans-les-villes-francaises)
+
+The reuse is registered on data.gouv.fr and linked to both
+original datasets: IRVE and INSEE population data.
 
 ## 9. Credits
 
